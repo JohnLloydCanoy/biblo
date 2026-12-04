@@ -1,4 +1,4 @@
-# Biblo
+# Biblo v1.0.0
 
 Biblo is a set of plain-language instructions that make AI assistants answer directly: verdict first, no filler, no guessing.
 
